@@ -1,13 +1,22 @@
-# compiled output
+
+# =====================================
+# COMPILED OUTPUT
+# =====================================
 /dist
 /node_modules
 /build
+/coverage
+/.nyc_output
 
-# TypeScript build cache
+# =====================================
+# TYPESCRIPT
+# =====================================
 *.tsbuildinfo
 
-# Logs
-logs
+# =====================================
+# LOGS
+# =====================================
+logs/
 *.log
 npm-debug.log*
 pnpm-debug.log*
@@ -15,15 +24,17 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
-# OS
+# =====================================
+# OPERATING SYSTEM
+# =====================================
 .DS_Store
+Thumbs.db
+desktop.ini
 
-# Tests
-/coverage
-/.nyc_output
-
-# IDEs and editors
-/.idea
+# =====================================
+# IDE AND EDITORS
+# =====================================
+.idea/
 .project
 .classpath
 .c9/
@@ -31,29 +42,75 @@ lerna-debug.log*
 .settings/
 *.sublime-workspace
 
-# IDE - VSCode
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 
-# dotenv environment variable files
+# =====================================
+# AI EDITOR CONFIGURATION
+# =====================================
+.agents/
+.claude/
+.cursor/
+.devin/
+
+# =====================================
+# ENVIRONMENT VARIABLES
+# =====================================
 .env
-.env.development.local
-.env.test.local
-.env.production.local
-.env.local
+.env.*
+!.env.example
+!.env.docker.example
 
-# temp directory
-.temp
-.tmp
+# =====================================
+# DOCKER LOCAL FILES
+# =====================================
+docker-compose.override.yml
 
-# Runtime data
-pids
+# =====================================
+# POSTMAN LOCAL CONFIGURATION
+# =====================================
+.postman/
+
+# =====================================
+# TEMPORARY FILES
+# =====================================
+.temp/
+.tmp/
+temp/
+tmp/
+
+# =====================================
+# RUNTIME DATA
+# =====================================
+pids/
 *.pid
 *.seed
 *.pid.lock
 
-# Diagnostic reports (https://nodejs.org/api/report.html)
+# =====================================
+# DIAGNOSTIC REPORTS
+# =====================================
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# =====================================
+# PRISMA LOCAL DATA
+# =====================================
+prisma/*.db
+prisma/*.db-journal
+
+# =====================================
+# BACKUP FILES
+# =====================================
+*.bak
+*.backup
+*.old
+*~
+
+# =====================================
+# LOCAL FILES
+# =====================================
+.DS_Store
+Dockerfile.txt
